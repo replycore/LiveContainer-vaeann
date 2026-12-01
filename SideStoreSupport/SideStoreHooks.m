@@ -52,11 +52,11 @@
 @implementation NSBundle(SideStoreHooks)
 
 + (NSString*)hook_appbundleIdentifier {
-    return @"com.kdt.livecontainer";
+    return @"com.kdt.livecontainer.vaeann";
 }
 
 + (NSString*)hook_storeAppBundleIdentifier {
-    return @"com.kdt.livecontainer";
+    return @"com.kdt.livecontainer.vaeann";
 }
 
 - (NSString*)hook_altstoreAppGroup {
